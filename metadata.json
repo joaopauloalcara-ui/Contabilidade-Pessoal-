@@ -1,0 +1,6 @@
+{
+  "name": "SaldoLivre",
+  "description": "Aplicativo responsivo para celular e computador de controle de gastos pessoais com salário mensal e saldo restante automático.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
